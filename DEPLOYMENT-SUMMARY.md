@@ -41,7 +41,7 @@ Successfully deployed comprehensive API documentation for all Hinna microservice
 | **hinna-system-settings** | 25 | Centralized configuration |
 | **hinna-email-microservice** | 14 | Email delivery service |
 | **hinna-booking-service** | 8 | Booking & reservation management |
-| **hinna-wordpress** | 7 | WordPress integration |
+| **hinna-websites** | 7 | WordPress integration |
 | **hinna-main-interface** | 0 | Frontend interface (no backend APIs) |
 | **hinna-reporting** | 0 | Reporting system (no APIs discovered) |
 | **hinna-service-builder** | 0 | Service builder tool (no APIs discovered) |
